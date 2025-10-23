@@ -1,0 +1,119 @@
+{
+  "1001": {
+    "name": "Wanda Kole",
+    "pin": "2984",
+    "balance": 100,
+    "history": []
+  },
+  "1002": {
+    "name": "Tester",
+    "pin": "0000",
+    "balance": 150,
+    "history": [
+      {
+        "type": "deposit",
+        "amount": 50,
+        "timestamp": "2025-10-20 22:17:59"
+      }
+    ]
+  },
+  "1003": {
+    "name": "Tester",
+    "pin": "0000",
+    "balance": 150,
+    "history": [
+      {
+        "type": "deposit",
+        "amount": 50,
+        "timestamp": "2025-10-20 22:19:28"
+      }
+    ]
+  },
+  "1004": {
+    "name": "Tester",
+    "pin": "0000",
+    "balance": 150,
+    "history": [
+      {
+        "type": "deposit",
+        "amount": 50,
+        "timestamp": "2025-10-20 22:29:44"
+      }
+    ]
+  },
+  "1005": {
+    "name": "Tester",
+    "pin": "0000",
+    "balance": 150,
+    "history": [
+      {
+        "type": "deposit",
+        "amount": 50,
+        "timestamp": "2025-10-20 22:29:53"
+      }
+    ]
+  },
+  "1006": {
+    "name": "John Doe",
+    "pin": "4711",
+    "balance": 9890.0,
+    "history": [
+      {
+        "type": "withdrawal",
+        "amount": 100.0,
+        "timestamp": "2025-10-21 11:10:14"
+      },
+      {
+        "type": "withdrawal",
+        "amount": 10.0,
+        "timestamp": "2025-10-21 11:11:09"
+      }
+    ]
+  },
+  "1007": {
+    "name": "Bruce Wayne",
+    "pin": "7600",
+    "balance": 59992200.0,
+    "history": [
+      {
+        "type": "withdrawal",
+        "amount": 7800.0,
+        "timestamp": "2025-10-22 23:36:09"
+      }
+    ]
+  },
+  "1008": {
+    "name": "Brent Cole",
+    "pin": "6598",
+    "balance": 8940.0,
+    "history": [
+      {
+        "type": "withdrawal",
+        "amount": 60.0,
+        "timestamp": "2025-10-22 23:44:20"
+      }
+    ]
+  },
+  "1009": {
+    "name": "James Blake",
+    "pin": "3200",
+    "balance": 9982.0,
+    "history": [
+      {
+        "type": "withdrawal",
+        "amount": 10.0,
+        "timestamp": "2025-10-22 23:50:06"
+      },
+      {
+        "type": "deposit",
+        "amount": 80.0,
+        "timestamp": "2025-10-22 23:53:24"
+      },
+      {
+        "type": "withdrawal",
+        "amount": 88.0,
+        "timestamp": "2025-10-22 23:53:32"
+      }
+    ]
+  }
+}
